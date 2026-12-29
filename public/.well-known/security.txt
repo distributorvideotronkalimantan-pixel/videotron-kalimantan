@@ -1,0 +1,4 @@
+Contact: mailto:distributorvideotron.kalimantan@gmail.com
+Preferred-Languages: id, en
+Canonical: https://distributorvideotronkalimantan.com/.well-known/security.txt
+Expires: 2027-12-31T23:59:59.000Z

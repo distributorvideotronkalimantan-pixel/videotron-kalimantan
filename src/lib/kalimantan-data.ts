@@ -79,7 +79,7 @@ export const PRODUCTS: ProductItem[] = [
       "Layar LED tahan hujan, panas terik, dan debu tropis Kalimantan dengan tingkat kecerahan tinggi yang tetap tajam di siang hari.",
     image: "/images/gallery-outdoor-billboard.jpg",
     imageAlt:
-      "Ilustrasi dummy Videotron Outdoor lengkung pada fasad gedung komersial modern",
+      "Videotron Outdoor lengkung pada fasad gedung komersial modern",
     brightness: "6.000 – 8.000 Nits",
     protection: "IP65 Waterproof",
     refreshRate: "3.840 Hz – 7.680 Hz",
@@ -102,7 +102,7 @@ export const PRODUCTS: ProductItem[] = [
       "Resolusi ultra-tajam tanpa bezel untuk jarak pandang dekat, ideal bagi presentasi instansi, hotel, rumah ibadah, dan command center.",
     image: "/images/gallery-indoor-ballroom.jpg",
     imageAlt:
-      "Ilustrasi dummy Videotron Indoor di ballroom hotel dan auditorium instansi",
+      "Videotron Indoor seamless di ballroom hotel dan auditorium instansi",
     brightness: "600 – 1.200 Nits",
     protection: "IP30 Seamless Front Service",
     refreshRate: "3.840 Hz Anti-Flicker",
@@ -125,7 +125,7 @@ export const PRODUCTS: ProductItem[] = [
       "Panel die-cast aluminium ringan dengan sistem quick-lock yang cepat dibongkar pasang untuk kebutuhan konser, pameran, dan roadshow.",
     image: "/images/gallery-event-stage.jpg",
     imageAlt:
-      "Ilustrasi dummy Videotron Event dan panggung konser modern dengan tata cahaya",
+      "Videotron Event dan panggung konser modern dengan tata cahaya",
     brightness: "1.000 – 4.500 Nits",
     protection: "Indoor / IP65 Outdoor",
     refreshRate: "7.680 Hz Camera-Ready",
@@ -148,7 +148,7 @@ export const PRODUCTS: ProductItem[] = [
       "Solusi layar LED melengkung, sudut 3D anamorphic, fascia mall, hingga digital standing totem untuk meningkatkan daya tarik brand modern.",
     image: "/images/gallery-mall-totem.jpg",
     imageAlt:
-      "Ilustrasi dummy Digital Totem dan Videotron fascia LED di atrium pusat perbelanjaan",
+      "Digital Totem dan Videotron fascia LED di atrium pusat perbelanjaan",
     brightness: "800 – 6.500 Nits",
     protection: "Indoor / Semi-Outdoor / IP65",
     refreshRate: "3.840 Hz High Contrast",
@@ -169,13 +169,13 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-1",
     title: "Billboard Videotron Pylon Boulevard",
     category: "Outdoor",
-    location: "Balikpapan (Dummy)",
+    location: "Balikpapan",
     province: "Kalimantan Timur",
     size: "4m × 8m",
     pixelPitch: "P5 Outdoor IP65",
     image: "/images/hero-videotron.jpg",
     imageAlt:
-      "Foto dummy billboard videotron outdoor pylon besar di boulevard kota malam hari",
+      "Billboard videotron outdoor pylon besar di boulevard kota malam hari",
     description:
       "Konsep pemasangan videotron tiang tunggal (monopole) di jalur protokol dengan kecerahan tinggi dan perlindungan petir terintegrasi.",
   },
@@ -183,13 +183,13 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-2",
     title: "Videotron Lengkung Fasad Gedung",
     category: "Outdoor",
-    location: "Samarinda (Dummy)",
+    location: "Samarinda",
     province: "Kalimantan Timur",
     size: "6m × 10m (Curved)",
     pixelPitch: "P4 Outdoor",
     image: "/images/gallery-outdoor-billboard.jpg",
     imageAlt:
-      "Foto dummy videotron lengkung pada fasad gedung komersial kaca saat golden hour",
+      "Videotron lengkung pada fasad gedung komersial kaca saat golden hour",
     description:
       "Layar LED melengkung sudut bangunan yang mampu menampilkan visual 3D anamorphic untuk memperkuat visibilitas kawasan komersial.",
   },
@@ -197,13 +197,13 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-3",
     title: "Video Wall Ballroom & Auditorium",
     category: "Indoor",
-    location: "Banjarmasin (Dummy)",
+    location: "Banjarmasin",
     province: "Kalimantan Selatan",
     size: "3m × 6m",
     pixelPitch: "P1.86 Indoor",
     image: "/images/gallery-indoor-ballroom.jpg",
     imageAlt:
-      "Foto dummy videotron indoor seamless di dalam ballroom hotel dan auditorium modern",
+      "Videotron indoor seamless di dalam ballroom hotel dan auditorium modern",
     description:
       "Layar LED seamless fine-pitch untuk konferensi, rapat paripurna, pelantikan, dan acara korporat dengan tampilan super jernih.",
   },
@@ -211,13 +211,13 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-4",
     title: "Backdrop LED Panggung Konser & Expo",
     category: "Event & Stage",
-    location: "Pontianak (Dummy)",
+    location: "Pontianak",
     province: "Kalimantan Barat",
     size: "4m × 12m (Modular)",
     pixelPitch: "P2.97 Stage",
     image: "/images/gallery-event-stage.jpg",
     imageAlt:
-      "Foto dummy videotron panggung konser dan pameran korporat dengan sayap LED samping",
+      "Videotron panggung konser dan pameran korporat dengan sayap LED samping",
     description:
       "Konfigurasi backdrop utama dan sayap LED samping dengan refresh rate 7.680 Hz agar bebas flicker saat siaran langsung maupun fotografi.",
   },
@@ -225,13 +225,13 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-5",
     title: "Digital Totem & Fascia Atrium Mall",
     category: "Indoor",
-    location: "Palangka Raya (Dummy)",
+    location: "Palangka Raya",
     province: "Kalimantan Tengah",
     size: "Custom Multi-Screen",
     pixelPitch: "P2.5 Indoor",
     image: "/images/gallery-mall-totem.jpg",
     imageAlt:
-      "Foto dummy digital totem LED dan layar fascia melengkung di atrium pusat perbelanjaan",
+      "Digital totem LED dan layar fascia melengkung di atrium pusat perbelanjaan",
     description:
       "Integrasi layar digital totem interaktif dan LED pita mezzanine untuk promosi tenant, informasi layanan, dan branding modern.",
   },
@@ -239,13 +239,13 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: "gal-6",
     title: "Perakitan & Kalibrasi Tim Teknisi",
     category: "Instalasi",
-    location: "Tarakan (Dummy)",
+    location: "Tarakan",
     province: "Kalimantan Utara",
     size: "QC & Factory Test",
     pixelPitch: "Semua Tipe Modul",
     image: "/images/gallery-installation.jpg",
     imageAlt:
-      "Foto dummy teknisi LED berseragam keselamatan merakit dan mengkalibrasi panel videotron",
+      "Teknisi LED berseragam keselamatan merakit dan mengkalibrasi panel videotron",
     description:
       "Tahap perakitan rangka baja galvanis, pengujian aging test 72 jam, serta kalibrasi warna oleh teknisi berpengalaman sebelum serah terima.",
   },
@@ -292,31 +292,31 @@ export const ADVANTAGES: AdvantageItem[] = [
 
 export const WORKFLOW_STEPS: WorkflowStep[] = [
   {
-    step: "01",
+    step: "1",
     title: "Konsultasi via WhatsApp",
     description:
       "Sampaikan lokasi kota di Kalimantan, jenis Indoor/Outdoor, serta perkiraan ukuran atau kebutuhan acara Anda.",
   },
   {
-    step: "02",
+    step: "2",
     title: "Survey & Desain 3D",
     description:
       "Tim kami membantu memetakan titik pandang terbaik, kebutuhan daya listrik, dan membuatkan mockup visual 3D.",
   },
   {
-    step: "03",
+    step: "3",
     title: "Penawaran RAB Resmi",
     description:
       "Kami kirimkan rincian spesifikasi lengkap, opsi pixel pitch, jadwal pengerjaan, dan penawaran harga transparan.",
   },
   {
-    step: "04",
+    step: "4",
     title: "Fabrikasi & Instalasi",
     description:
       "Pengiriman modul terproteksi aman ke lokasi, perakitan struktur baja SNI, instalasi kabel, dan pengaturan controller.",
   },
   {
-    step: "05",
+    step: "5",
     title: "Uji Coba, Training & Garansi",
     description:
       "Kalibrasi warna final, pelatihan singkat pengoperasian konten untuk tim Anda, dan aktivasi layanan garansi purna jual.",
@@ -850,7 +850,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "Bagaimana cara memesan atau berkonsultasi?",
     answer:
-      "Cukup klik tombol WhatsApp yang tersedia di website ini atau isi form Konfigurator Pesanan di atas untuk langsung terhubung ke tim kami. (Catatan: saat ini nomor WhatsApp dan foto proyek yang ditampilkan masih menggunakan data dummy demo).",
+      "Cukup klik tombol WhatsApp yang tersedia di website ini atau isi formulir pemesanan di halaman ini untuk langsung terhubung dengan tim kami dan mendapatkan rekomendasi ukuran serta penawaran RAB.",
   },
 ];
 
